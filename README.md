@@ -4,6 +4,8 @@
   <img src="https://gitlab.com/ancientkira/flashpipe/-/raw/main/images/Screenshot_2025-12-22_at_5.44.40_PM.png" width="600">
 </p>
 
+![GitHub downloads](https://img.shields.io/github/downloads/AncientKira21/FlashPipe/total)
+
 FlashPipe is a macOS-native application built with **SwiftUI**, designed to simplify Android flashing tasks such as ADB detection, ROM sideloading, rooting, fastboot operations, and tool installation.
 
 ---
